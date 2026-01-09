@@ -148,9 +148,7 @@ cop "undo the last commit but keep changes"
 
 **Code analysis and implementation:**
 ```bash
-claude-code "refactor this function to be more efficient"
-# or use the alias
-claude "implement a binary search tree in Python"
+claude "refactor this function to be more efficient"
 ```
 
 **Complex problem-solving:**
@@ -161,6 +159,12 @@ claude "design a scalable architecture for a real-time chat app"
 **Code review:**
 ```bash
 claude "review this code for security vulnerabilities"
+```
+
+**Interactive mode:**
+```bash
+claude
+# Start an interactive session
 ```
 
 **Best for:**
@@ -249,7 +253,6 @@ The setup script creates convenient aliases:
 - `copilot` → `gh copilot` (GitHub Copilot)
 - `cop` → `gh copilot suggest` (Quick suggestions)
 - `copex` → `gh copilot explain` (Explain commands)
-- `claude` → `claude-code` (Claude Code CLI)
 
 ## 🔧 Troubleshooting
 

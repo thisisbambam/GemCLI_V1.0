@@ -156,7 +156,8 @@ add_alias "gai" "gemini"
 add_alias "copilot" "gh copilot"
 add_alias "cop" "gh copilot suggest"
 add_alias "copex" "gh copilot explain"
-add_alias "claude" "claude-code"
+# The @anthropic-ai/claude-code package provides the 'claude' command directly
+# No need for an alias as 'claude' is the actual command name
 
 # ============================================================================
 # Step 5: Set up environment variables
@@ -212,7 +213,7 @@ echo -e ""
 echo -e "${CYAN}Available commands:${NC}"
 echo -e "  ${GREEN}Gemini CLI:${NC}       gemini (or gai)"
 echo -e "  ${GREEN}GitHub Copilot:${NC}   gh copilot (or cop/copex)"
-echo -e "  ${GREEN}Claude Code:${NC}      claude-code (or claude)"
+echo -e "  ${GREEN}Claude Code:${NC}      claude"
 echo -e ""
 
 echo -e "${MAGENTA}For detailed usage instructions, see README.md${NC}\n"
