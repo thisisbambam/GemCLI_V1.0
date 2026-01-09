@@ -113,6 +113,7 @@ fi
 
 # Install GitHub Copilot CLI extension
 print_info "Installing GitHub Copilot CLI extension..."
+# Suppress stderr to avoid noise when extension is already installed (idempotent behavior)
 if gh extension install github/gh-copilot 2>/dev/null || gh extension upgrade gh-copilot 2>/dev/null; then
     print_success "GitHub Copilot CLI installed/updated"
 else
